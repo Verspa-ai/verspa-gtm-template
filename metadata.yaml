@@ -1,0 +1,9 @@
+homepage: "https://verspa.ai"
+documentation: "https://github.com/Verspa-ai/verspa-gtm-template#readme"
+versions:
+  # The newest version first. The sha is the commit, in the public repository, that holds this version of
+  # template.tpl: filled in when the version is published (see README.md, "Publishing"). The gallery reads it.
+  - sha: 0000000000000000000000000000000000000000
+    changeNotes: |2
+      First release. Adds the Verspa website tag for one site of a Verspa workspace, and tells it the visitor's
+      analytics choice from the container's consent mode (analytics_storage).
